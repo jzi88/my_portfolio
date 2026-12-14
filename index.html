@@ -1,263 +1,388 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Aljazi Alghamdi — Computer Science student at Taif University, interested in Cybersecurity, Web Development, and AI.">
-<title>Jazi Portfolio</title>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-
-</head>
-
-<body>
-<header><strong>ALJAZI</strong><nav>
-<a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
-</nav></header>
-
-<section class="hero reveal">
-
-    <div class="hero-text">
-        <small>COMPUTER SCIENCE STUDENT • TAIF UNIVERSITY</small>
-
-        <h1>Aljazi Alghamdi</h1>
-
-        <p class="sub">
-            Passionate about Cybersecurity, Web Development, and Artificial Intelligence.
-            Inspired by curiosity and continuous learning.
-        </p>
-
-        <a class="btn" href="#about">Explore</a>
-    </div>
-
-    <div class="hero-image">
-        <img src="images/profile.png" alt="Profile">
-    </div>
-
-</section>
-
-<section id="about">
-<h2 class="reveal">About Me</h2>
-<div class="card reveal">
-I'm a Computer Science student expected to graduate in 2027. I enjoy understanding how technology works from the ground up while exploring Cybersecurity, Web Development, and Artificial Intelligence.
-</div>
-</section>
-
-<section id="skills">
-<h2 class="reveal">Interests & Skills</h2>
-<div class="grid">
-<div class="card card-alt reveal"><h3>🔐 Cybersecurity</h3></div>
-<div class="card card-alt reveal"><h3>🌐 Web Development</h3></div>
-<div class="card card-alt reveal"><h3>🤖 Artificial Intelligence</h3></div>
-<div class="card card-alt reveal"><h3>HTML & CSS</h3></div>
-<div class="card card-alt reveal"><h3>C++</h3></div>
-<div class="card card-alt reveal"><h3>Linux environments</h3></div>
-<div class="card card-alt reveal"><h3>Computer Networks</h3></div>
-</div>
-</section>
-
-<section>
-<h2 class="reveal">Currently Learning</h2>
-<div class="grid">
-<div class="card card-alt reveal">Mobile App Development</div>
-<div class="card card-alt reveal">Cybersecurity</div>
-<div class="card card-alt reveal">AI Fundamentals</div>
-</div>
-</section>
-
-<section>
-<h2 class="reveal">Summer Training</h2>
-<div class="card reveal">
-<b>AI & Robotics Summer Training (2026)</b><br><br>
-Spent two months in an intensive AI and Robotics summer training program,
- taking projects from concept to working hardware. I built and trained machine
-  learning models in Python, developed real-time computer vision features like color
-   recognition using OpenCV, and wired up custom robotics using Arduino and ESP32
-    microcontrollers with servo motors. The hands-on builds really 
-sharpened my real-world troubleshooting and practical coding skills.
-</div>
-</section>
-
-<section id="projects">
-
-<h2 class="reveal">Projects</h2>
-
-<div class="card card-highlight reveal">
-
-<b>City of Roses</b><br><br>
-A tourism website showcasing the beauty of Taif.
-<br><br>
-<a href="https://jzi88.github.io/city-of-roses/">View the City of Roses project </a>
-
-<br><br>
-<b>Restaurant Ordering System</b><br><br>
-a web-based system designed to simplify the ordering process inside restaurants.
-<br><br>
-<a href="https://jzi88.github.io/Restaurant-Ordering-System/">View the Restaurant project </a>
-
-<br><br>
-<b>Voice ai assistant</b><br><br>
-A web-based AI voice assistant that allows users to interact using speech or text.
-<br><br>
-<a href="https://github.com/jzi88/voice-ai-assistant">github repository link</a>
-
-<br><br>
-<b>Color Recognition</b><br><br>
-This project demonstrates real-time color recognition using OpenCV and Python. 
-<br><br>
-<a href="https://github.com/jzi88/Color-Recognition-using-OpenCV">github repository link</a>
-
-
-
-</div>
-
-
-</section>
-
-<section id="contact">
-<h2 class="reveal">Contact</h2>
-<div class="card reveal">
-<a href="https://github.com/jzi88">GitHub</a> • <a href="https://www.linkedin.com/in/aljazi-alghamdi-b6480a381?utm_source=share_via&utm_content=profile&utm_medium=member_ios">LinkedIn</a> • <a href="mailto:jaziii30jj@gmail.com">Email</a>
-</div>
-</section>
-
-
-<!-- Resume Side Tab -->
-<div class="resume-tab">
-    <button class="resume-trigger" onclick="toggleResume()">
-        <span>RESUME</span>
-        <span class="resume-arrow">↓</span>
-    </button>
-
-    <div class="resume-panel" id="resumePanel">
-        <button class="resume-close" onclick="toggleResume()">×</button>
-
-        <div class="resume-icon">📄</div>
-
-        <h3>My Resume</h3>
-        <p>
-            View my education, experience, skills, and projects.
-        </p>
-
-        <div class="resume-buttons">
-            <a href="Aljazi_cv.pdf" target="_blank" class="resume-view">
-                View CV
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+        <meta content="Aljazi Alghamdi — Computer Science student at Taif University, interested in Cybersecurity, Web Development, and AI." name="description"/>
+        <title>
+            Jazi Portfolio
+        </title>
+        <link href="style.css" rel="stylesheet"/>
+        <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Space+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+        <script defer="" src="script.js">
+        </script>
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/>
+    </head>
+    <body>
+        <a class="skip" href="#about">
+            Skip to content
+        </a>
+        <header class="site-header">
+            <a class="brand" href="#home">
+                <span aria-hidden="true">
+                    ✿
+                </span>
+                Aljazi
             </a>
-
-            <a href="Aljazi_cv.pdf" download class="resume-download">
-                Download PDF ↓
-            </a>
-        </div>
-    </div>
-</div>
-
-
-
-<footer> 2026 Aljazi • Computer Science Student</footer>
-
-<script>
-  const revealEls = document.querySelectorAll('.reveal');
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('show');
-      }
-    });
-  }, { threshold: 0.15 });
-  revealEls.forEach(el => io.observe(el));
-</script>
-
-
-
-</body>
-
-<canvas id="network-canvas" style="position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:0.5;"></canvas>
-
-<script>
-const netCanvas = document.getElementById('network-canvas');
-const netCtx = netCanvas.getContext('2d');
-netCanvas.width = window.innerWidth;
-netCanvas.height = window.innerHeight;
-
-let mouse = { x: null, y: null };
-let dots = [];
-const dotCount = 60;
-
-for (let i = 0; i < dotCount; i++) {
-  dots.push({
-    x: Math.random() * netCanvas.width,
-    y: Math.random() * netCanvas.height,
-    vx: (Math.random() - 0.5) * 0.5,
-    vy: (Math.random() - 0.5) * 0.5
-  });
-}
-
-window.addEventListener('mousemove', (e) => {
-  mouse.x = e.clientX;
-  mouse.y = e.clientY;
-});
-
-window.addEventListener('resize', () => {
-  netCanvas.width = window.innerWidth;
-  netCanvas.height = window.innerHeight;
-});
-
-function drawNetwork() {
-  netCtx.clearRect(0, 0, netCanvas.width, netCanvas.height);
-
-  dots.forEach(dot => {
-    dot.x += dot.vx;
-    dot.y += dot.vy;
-
-    if (dot.x < 0 || dot.x > netCanvas.width) dot.vx *= -1;
-    if (dot.y < 0 || dot.y > netCanvas.height) dot.vy *= -1;
-
-    if (mouse.x) {
-      const dx = mouse.x - dot.x;
-      const dy = mouse.y - dot.y;
-      const dist = Math.sqrt(dx * dx + dy * dy);
-      if (dist < 120) {
-        dot.x -= dx * 0.01;
-        dot.y -= dy * 0.01;
-      }
-    }
-
-    netCtx.beginPath();
-    netCtx.arc(dot.x, dot.y, 2, 0, Math.PI * 2);
-    netCtx.fillStyle = '#7288A7';
-    netCtx.fill();
-  });
-
-  for (let i = 0; i < dots.length; i++) {
-    for (let j = i + 1; j < dots.length; j++) {
-      const dx = dots[i].x - dots[j].x;
-      const dy = dots[i].y - dots[j].y;
-      const dist = Math.sqrt(dx * dx + dy * dy);
-      if (dist < 130) {
-        netCtx.beginPath();
-        netCtx.moveTo(dots[i].x, dots[i].y);
-        netCtx.lineTo(dots[j].x, dots[j].y);
-        netCtx.strokeStyle = `rgba(114, 136, 167, ${1 - dist / 130})`;
-        netCtx.lineWidth = 0.6;
-        netCtx.stroke();
-      }
-    }
-  }
-
-  requestAnimationFrame(drawNetwork);
-}
-
-drawNetwork();
-
-function toggleResume() {
-    const panel = document.getElementById("resumePanel");
-
-    panel.classList.toggle("active");
-}
-
-
-</script>
-
+            <nav aria-label="Main navigation">
+                <a href="#about">
+                    About
+                </a>
+                <a href="#skills">
+                    Skills
+                </a>
+                <a href="#projects">
+                    Projects
+                </a>
+                <a href="#contact">
+                    Contact
+                </a>
+            </nav>
+        </header>
+        <main class="shell" id="home">
+            <section aria-labelledby="hero-title" class="hero pixel-frame">
+                <div class="hero-copy">
+                    <img alt="" aria-hidden="true" class="vine" src="images/vine.png"/>
+                    <small>
+                        COMPUTER SCIENCE STUDENT · TAIF UNIVERSITY
+                    </small>
+                    <h1 id="hero-title">
+                        Aljazi
+                        <br/>
+                        Alghamdi
+                        <span aria-hidden="true" class="cursor">
+                            _
+                        </span>
+                    </h1>
+                    <p>
+                        Passionate about Cybersecurity, Web Development, and Artificial Intelligence. Inspired by curiosity and continuous learning.
+                    </p>
+                    <div class="actions">
+                        <a class="btn primary" href="#projects">
+                            ▣ Explore My Work →
+                        </a>
+                        <a class="btn" href="Aljazi_cv.pdf" rel="noopener" target="_blank">
+                            ▤ View CV
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-art">
+                    <img alt="Pixel art workspace with a laptop, sleeping cat, and pink city skyline" src="images/hero.webp"/>
+                </div>
+            </section>
+            <div class="dashboard">
+                <div class="dashboard-column">
+                    <section class="window pixel-frame" id="about">
+                        <h2 class="bar">
+                            <span>
+                                ♙
+                            </span>
+                            About Me
+                        </h2>
+                        <div class="inside about">
+                            <img alt="Pixel art character using a laptop" class="character-sprite" height="526" id="aboutCharacter" src="images/character-frames/frame-1.png" width="370"/>
+                            <p>
+                                I'm a Computer Science student expected to graduate in 2027.
+                             I enjoy understanding how technology works from the ground
+                              up while exploring Cybersecurity, Web Development, and Artificial Intelligence.
+                            </p>
+                        </div>
+                    </section>
+                    <section class="window pixel-frame" id="skills">
+                        <h2 class="bar">
+                            <span>
+                                〈/〉
+                            </span>
+                            Skills
+                        </h2>
+                        <div class="inside">
+                            <div class="skills-icons">
+                                <div class="skill-item">
+                                    <i class="fa-solid fa-shield-halved">
+                                    </i>
+                                    <span>
+                                        Cybersecurity
+                                    </span>
+                                </div>
+                                <div class="skill-item">
+                                    <i class="fa-solid fa-code">
+                                    </i>
+                                    <span>
+                                        Web Development
+                                    </span>
+                                </div>
+                                <div class="skill-item">
+                                    <i class="fa-solid fa-brain">
+                                    </i>
+                                    <span>
+                                        Artificial Intelligence
+                                    </span>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-logo-group">
+                                        <i class="fa-brands fa-html5">
+                                        </i>
+                                        <i class="fa-brands fa-css3-alt">
+                                        </i>
+                                    </div>
+                                    <span>
+                                        HTML & CSS
+                                    </span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="cpp-logo">
+                                        C++
+                                    </span>
+                                    <span>
+                                        C++
+                                    </span>
+                                </div>
+                                <div class="skill-item">
+                                    <i class="fa-brands fa-linux">
+                                    </i>
+                                    <span>
+                                        Linux Environments
+                                    </span>
+                                </div>
+                                <div class="skill-item">
+                                    <i class="fa-solid fa-network-wired">
+                                    </i>
+                                    <span>
+                                        Computer Networks
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="window pixel-frame" id="training">
+                        <h2 class="bar">
+                            <span>
+                                ▣
+                            </span>
+                            Experience & Training
+                        </h2>
+                        <div class="inside training">
+                            <img alt="Pixel art city skyline" src="images/training.webp"/>
+                            <div>
+                                <h3>
+                                    AI & Robotics Summer Training (2026)
+                                </h3>
+                                <p>
+                                    Spent two months in an intensive AI and Robotics summer training
+                                 program, working on machine learning, computer vision, and robotics using
+                                  Arduino and ESP32.
+                                </p>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="window pixel-frame" id="certifications">
+                        <h2 class="bar">
+                            <span>
+                                ✿
+                            </span>
+                            Certifications
+                        </h2>
+                        <div class="inside cert">
+                            <span aria-hidden="true" class="cert-icon">
+                                ♜
+                            </span>
+                            <div>
+                                <h3>
+                                    CompTIA Security+
+                                </h3>
+                                <p>
+                                    SY0-701 · Score: 794 / 900
+                                </p>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+                <div class="dashboard-column">
+                    <section class="window pixel-frame" id="learning">
+                        <h2 class="bar">
+                            <span>
+                                ▤
+                            </span>
+                            Currently Learning
+                        </h2>
+                        <div class="inside learning">
+                            <article class="learning-item">
+                                <span aria-hidden="true" class="learning-icon">
+                                    〈/〉
+                                </span>
+                                <div>
+                                    <h3>
+                                        Hack The Box Academy
+                                    </h3>
+                                    <p class="learning-subtitle">
+                                        Penetration Tester Path
+                                    </p>
+                                    <p>
+                                        Building practical skills in enumeration, vulnerability assessment, 
+                                    exploitation, and privilege escalation through hands-on labs.
+                                    </p>
+                                </div>
+                            </article>
+                            <article class="learning-item">
+                                <span aria-hidden="true" class="learning-icon">
+                                    ♜
+                                </span>
+                                <div>
+                                    <h3>
+                                        KAUST
+                                    </h3>
+                                    <p class="learning-subtitle">
+                                        Professional Development
+                                    </p>
+                                    <p>
+                                        My next learning milestone, with a focus on strengthening my technical and cybersecurity skills.
+                                    </p>
+                                </div>
+                            </article>
+                            <article class="learning-item">
+                                <span aria-hidden="true" class="learning-icon">
+                                    ◎
+                                </span>
+                                <div>
+                                    <h3>
+                                        Ulfa — Graduation Project
+                                    </h3>
+                                    <p class="learning-subtitle">
+                                        AI & Assistive Technology
+                                    </p>
+                                    <p>
+                                        Working with my team on an AI-assisted platform for children with
+                                     Down syndrome and developmental disorders, combining educational 
+                                     games and caregiver guidance.
+                                    </p>
+                                </div>
+                            </article>
+                        </div>
+                    </section>
+                    <section class="window pixel-frame" id="projects">
+                        <h2 class="bar">
+                            <span>
+                                ✦
+                            </span>
+                            Projects
+                        </h2>
+                        <div class="inside project-grid">
+                            <a class="project" href="https://jzi88.github.io/city-of-roses/" rel="noopener" target="_blank">
+                                <img alt="Pixel art rose garden project image" src="images/city-of-roses.webp"/>
+                                <div>
+                                    <h3>
+                                        City of Roses ↗
+                                    </h3>
+                                    <p>
+                                        A tourism website showcasing Taif.
+                                    </p>
+                                </div>
+                            </a>
+                            <a class="project" href="https://jzi88.github.io/Restaurant-Ordering-System/" rel="noopener" target="_blank">
+                                <img alt="Pixel art restaurant ordering system project image" src="images/restaurant-ordering.webp"/>
+                                <div>
+                                    <h3>
+                                        Restaurant Ordering System ↗
+                                    </h3>
+                                    <p>
+                                        A web-based restaurant ordering system.
+                                    </p>
+                                </div>
+                            </a>
+                            <a class="project" href="https://github.com/jzi88/Color-Recognition-using-OpenCV" rel="noopener" target="_blank">
+                                <img alt="Pixel art color recognition project image" src="images/color-recognition.webp"/>
+                                <div>
+                                    <h3>
+                                        Color Recognition ↗
+                                    </h3>
+                                    <p>
+                                        Real-time recognition using OpenCV and Python.
+                                    </p>
+                                </div>
+                            </a>
+                            <a class="project" href="https://github.com/jzi88/voice-ai-assistant" rel="noopener" target="_blank">
+                                <img alt="Pixel art voice AI assistant project image" src="images/voice-ai-assistant.webp"/>
+                                <div>
+                                    <h3>
+                                        Voice AI Assistant ↗
+                                    </h3>
+                                    <p>
+                                        A web-based assistant for speech and text.
+                                    </p>
+                                </div>
+                            </a>
+                            <a class="project" href="https://timely-kleicha-e28d19.netlify.app/" rel="noopener" target="_blank">
+                                <img alt="Parcel Rush pixel art bicycle delivery game" src="images/parcel-rush.png"/>
+                                <div>
+                                    <h3>
+                                        Parcel Rush ↗
+                                    </h3>
+                                    <p>
+                                        A cozy 2D pixel-art bicycle delivery game built using Phaser 3 and JavaScript, featuring multiple levels, timed deliveries, and animated characters.
+                                    </p>
+                                </div>
+                            </a>
+                        </div>
+                    </section>
+                </div>
+                <div class="dashboard-bottom">
+                    <section class="window pixel-frame" id="resume">
+                        <h2 class="bar">
+                            <span>
+                                ▤
+                            </span>
+                            Resume
+                        </h2>
+                        <div class="inside">
+                            <h3>
+                                My Resume
+                            </h3>
+                            <p>
+                                View my education, experience, skills, and projects.
+                            </p>
+                            <div class="resume-actions">
+                                <a class="btn primary" href="Aljazi_cv.pdf" rel="noopener" target="_blank">
+                                    View CV →
+                                </a>
+                                <a class="btn" download="" href="Aljazi_cv.pdf">
+                                    Download PDF ↓
+                                </a>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="window pixel-frame contact" id="contact">
+                        <h2 class="bar">
+                            <span>
+                                ✉
+                            </span>
+                            Contact
+                        </h2>
+                        <div class="inside">
+                            <h3>
+                                Let's connect!
+                            </h3>
+                            <div class="socials">
+                                <a href="https://github.com/jzi88" rel="noopener" target="_blank">
+                                    GitHub
+                                </a>
+                                <a href="https://www.linkedin.com/in/aljazi-alghamdi-b6480a381?utm_source=share_via&utm_content=profile&utm_medium=member_ios" rel="noopener" target="_blank">
+                                    LinkedIn
+                                </a>
+                                <a href="mailto:jaziii30jj@gmail.com">
+                                    Email
+                                </a>
+                            </div>
+                            <img alt="" aria-hidden="true" class="flowers" src="images/flowers.png"/>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <img alt="" aria-hidden="true" src="images/footer.png"/>
+            <p>
+                2026 Aljazi · Computer Science Student
+            </p>
+        </footer>
+    </body>
 </html>
